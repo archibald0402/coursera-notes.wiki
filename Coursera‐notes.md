@@ -14,3 +14,10 @@
 * unstructured data：資料的數值沒有直接的意義，例如聲音、圖片、文字
 
 note：unstructured data在機器學習的難度比structured data高許多。
+
+## 深度學習的發展
+深度學習的技術很早就有了，但是近年才大幅被使用，以下是一些原因：
+1. Data：深度學習需要很多資料，而近幾十年來人類經歷了數位化，累積的資料足夠多了
+2. Computation：電腦的算力因為CPU、GPU的發展變得更強大
+3. Algorithms：演算法不斷地創新
+
