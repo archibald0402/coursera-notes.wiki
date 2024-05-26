@@ -18,6 +18,6 @@ note：unstructured data在機器學習的難度比structured data高許多。
 ## 深度學習的發展
 深度學習的想法以及技術很早就有了，但是近年才有大幅地發展（應用），主要有三個原因：
 1. Data：深度學習需要很多資料，而近幾十年來人類經歷了數位化，累積的資料足夠多了
-2. Computation：電腦的算力因為CPU、GPU的發展變得更強大
+2. Computation：電腦的算力因為CPU、GPU的進步變得更強大
 3. Algorithms：演算法不斷地創新
 
