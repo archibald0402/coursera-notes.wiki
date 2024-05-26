@@ -12,5 +12,4 @@
 ### 原始資料種類：
 * structured data：資料的數值具有意義，例如價格、年齡
 * unstructured data：資料的數值沒有直接的意義，例如聲音、圖片、文字
-
-_note：unstructured data在機器學習的難度比structured data高許多。_
+note：unstructured data在機器學習的難度比structured data高許多。
