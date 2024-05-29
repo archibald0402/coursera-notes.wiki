@@ -21,3 +21,15 @@ note：unstructured data在機器學習的難度比structured data高許多。
 2. Computation：電腦的算力因為CPU、GPU的進步變得更強大
 3. Algorithms：演算法不斷地創新
 
+# Week2
+## Binary Classification
+
+二元分類器可以把要分析的目標分成兩類，例如辨識照片裡是否有貓咪，有的話輸出為1，沒有則為0。
+
+簡單來說，一張圖片可以拆為RGB三種顏色的疊加，假設圖片大小為64pixels*64pixels，則這張圖片可以被表示成dimension為64*64*3的特徵向量，這個向量就是input（x），經過二元分類器得到到的結果為y。
+
+## Logistic Regression
+
+在一樣的情境中，我們想要辨識一張圖片是不是貓的圖片，可以透過x來得到y，經過羅吉斯迴歸得到的y hat是一個y=1的機率，也就是這張圖片是貓的機率。
+
+其方程式為`\sigma`
